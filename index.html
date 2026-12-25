@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Get MoneyApp</title>
+<link rel="icon" href="icon.png">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0b6b4f; color: #1d2723; font: 16px/1.5 system-ui, -apple-system, Roboto, "Segoe UI", sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+  header { position: relative; overflow: hidden; display: flex; justify-content: center; align-items: center; flex: 1; min-height: 220px; padding: 40px 24px 64px; }
+  header::before, header::after { content: ""; position: absolute; border-radius: 50%; background: #0e7a5b; }
+  header::before { width: 280px; height: 280px; right: -90px; top: -80px; }
+  header::after { width: 220px; height: 220px; left: -100px; bottom: -30px; }
+  header img { position: relative; z-index: 1; width: 128px; height: 128px; border-radius: 30px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+  main { position: relative; background: #fdfdfc; border-radius: 28px 28px 0 0; margin-top: -28px; padding: 28px 24px 36px; }
+  .in { max-width: 420px; margin: 0 auto; }
+  h1 { font-size: 32px; line-height: 1.15; letter-spacing: -.6px; font-weight: 800; }
+  p.what { color: #5a6761; margin: 12px 0 22px; }
+  a.btn { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 27px; background: #0b6b4f; color: #fff; font-weight: 600; text-decoration: none; }
+  a.btn:focus-visible { outline: 3px solid #1d2723; outline-offset: 3px; }
+  .meta { color: #5a6761; font-size: 14px; text-align: center; margin-top: 10px; min-height: 21px; }
+  h2 { font-size: 14px; color: #5a6761; margin: 28px 0 4px; }
+  ol { list-style: none; counter-reset: n; }
+  li { counter-increment: n; display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid #e3e7e4; }
+  li:last-child { border: 0; }
+  li::before { content: counter(n); flex: none; width: 28px; height: 28px; border-radius: 50%; background: #dcefe6; color: #0b5a43; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+  .foot { color: #5a6761; font-size: 14px; margin-top: 14px; }
+  @media (min-width: 700px) {
+    body { align-items: center; justify-content: center; background: #0b6b4f; padding: 32px; }
+    header { flex: none; min-height: 0; width: 100%; max-width: 480px; padding-top: 8px; }
+    header::before, header::after { display: none; }
+    main { width: 100%; max-width: 480px; border-radius: 28px; }
+  }
+</style>
+</head>
+<body>
+<header><img src="icon.png" alt="MoneyApp icon" width="128" height="128"></header>
+<main>
+  <div class="in">
+    <h1>MoneyApp</h1>
+    <p class="what">Your daily spending and your shared bills, together in one app.</p>
+    <a class="btn" href="https://github.com/skyperocketmyth/get-moneyapp/releases/latest/download/MoneyApp.apk">Download for Android</a>
+    <p class="meta" id="meta" aria-live="polite"></p>
+    <h2>How to install</h2>
+    <ol>
+      <li><span>Tap Download, then open the file when it has finished.</span></li>
+      <li><span>If your phone asks about "unknown apps", tap Settings, turn on "Allow from this source" and go back. It asks because the app does not come from an app store.</span></li>
+      <li><span>Tap Install, then Open.</span></li>
+    </ol>
+    <p class="foot">For Android phones, version 10 or newer. The app tells you when there is a new version.</p>
+  </div>
+</main>
+<script>
+  fetch('latest.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (l) {
+    if (l && l.version && l.size) document.getElementById('meta').textContent = 'Version ' + l.version + ', ' + Math.round(l.size / 1048576) + ' MB';
+  }).catch(function () {});
+</script>
+</body>
+</html>
