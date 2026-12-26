@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "version": "0.4.0",
-  "notes": "First version with shared bills and updates from inside the app",
-  "url": "https://github.com/skyperocketmyth/get-moneyapp/releases/download/v0.4.0/MoneyApp.apk",
-  "sha256": "88c04c6196a52835c1292ad1607afed1fcba436436fcde35fb74d4df7e4c6400",
-  "size": 53701266
+  "versionCode": 7,
+  "version": "0.5.0",
+  "notes": "New name Money Wala and a new look. Widget and quick add, repeat bills, claims in one PDF, bank alerts to confirm, bank statement check, savings goals and a better search.",
+  "url": "https://github.com/skyperocketmyth/get-moneyapp/releases/download/v0.5.0/MoneyApp.apk",
+  "sha256": "1b26b0867c25f21eaa688279ecccbbc59a835d20cca309e7c114541060906ada",
+  "size": 72020733
 }
