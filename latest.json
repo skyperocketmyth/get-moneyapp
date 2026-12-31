@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "version": "0.5.0",
-  "notes": "New name Money Wala and a new look. Widget and quick add, repeat bills, claims in one PDF, bank alerts to confirm, bank statement check, savings goals and a better search.",
-  "url": "https://github.com/skyperocketmyth/get-moneyapp/releases/download/v0.5.0/MoneyApp.apk",
-  "sha256": "1b26b0867c25f21eaa688279ecccbbc59a835d20cca309e7c114541060906ada",
-  "size": 72020733
+  "versionCode": 8,
+  "version": "0.6.0",
+  "notes": "Insights starts with budget and spend by category. Excel for any month or dates. Budgets remembered by month.",
+  "url": "https://github.com/skyperocketmyth/get-moneyapp/releases/download/v0.6.0/MoneyApp.apk",
+  "sha256": "bd8823d54e3d47c8d33b42214b4d9ffca0792d71956f561769adc8ae525eb0fa",
+  "size": 72040337
 }
